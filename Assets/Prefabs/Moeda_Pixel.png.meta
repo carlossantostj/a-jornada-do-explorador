@@ -1,0 +1,509 @@
+fileFormatVersion: 2
+guid: 7f36ff9cff8b0fd4b851fde426670c1a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4334743722081476950
+    second: Moeda_Pixel_0
+  - first:
+      213: 7408286833185147524
+    second: Moeda_Pixel_1
+  - first:
+      213: 8163752348226087630
+    second: Moeda_Pixel_2
+  - first:
+      213: -5694989485324311828
+    second: Moeda_Pixel_3
+  - first:
+      213: 329546178674646210
+    second: Moeda_Pixel_4
+  - first:
+      213: -4764645748594468293
+    second: Moeda_Pixel_5
+  - first:
+      213: -7782734676603259071
+    second: Moeda_Pixel_6
+  - first:
+      213: -2490104059534591166
+    second: Moeda_Pixel_7
+  - first:
+      213: -485296248938932247
+    second: Moeda_Pixel_8
+  - first:
+      213: -3767229943974830768
+    second: Moeda_Pixel_9
+  - first:
+      213: 5637407697567791837
+    second: Moeda_Pixel_10
+  - first:
+      213: -3466126697919649525
+    second: Moeda_Pixel_11
+  - first:
+      213: 8721189410380536840
+    second: Moeda_Pixel_12
+  - first:
+      213: -1498118401514618341
+    second: Moeda_Pixel_13
+  - first:
+      213: 9157163690300253619
+    second: Moeda_Pixel_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Moeda_Pixel_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 231
+        width: 349
+        height: 483
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae9afc1d85e7d3c0800000000000000
+      internalID: -4334743722081476950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_1
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 727
+        width: 139
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a443ebf958fc660800000000000000
+      internalID: 7408286833185147524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_2
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 711
+        width: 161
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecae64ed1897b4170800000000000000
+      internalID: 8163752348226087630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_3
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 49
+        width: 543
+        height: 703
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce2e8a78c3557f0b0800000000000000
+      internalID: -5694989485324311828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_4
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 665
+        width: 393
+        height: 337
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc5df4e088c29400800000000000000
+      internalID: 329546178674646210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_5
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 768
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a93729fe390edb0800000000000000
+      internalID: -4764645748594468293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_6
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 743
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147b2fbdb0c2ef390800000000000000
+      internalID: -7782734676603259071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_7
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 70
+        width: 597
+        height: 918
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bbead0d8f517dd0800000000000000
+      internalID: -2490104059534591166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_8
+      rect:
+        serializedVersion: 2
+        x: 1470
+        y: 727
+        width: 9
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e75a2ff1a1e349f0800000000000000
+      internalID: -485296248938932247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_9
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 409
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d5a2a535c18bbc0800000000000000
+      internalID: -3767229943974830768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_10
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 381
+        width: 181
+        height: 315
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddab493ce681c3e40800000000000000
+      internalID: 5637407697567791837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_11
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 379
+        width: 227
+        height: 312
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b096000f128d5efc0800000000000000
+      internalID: -3466126697919649525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_12
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 319
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c51a8df83e70970800000000000000
+      internalID: 8721189410380536840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_13
+      rect:
+        serializedVersion: 2
+        x: 1370
+        y: 247
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12ce3e404d953be0800000000000000
+      internalID: -1498118401514618341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Moeda_Pixel_14
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 119
+        width: 37
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5a37e0cd7c41f70800000000000000
+      internalID: 9157163690300253619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Moeda_Pixel_0: -4334743722081476950
+      Moeda_Pixel_1: 7408286833185147524
+      Moeda_Pixel_10: 5637407697567791837
+      Moeda_Pixel_11: -3466126697919649525
+      Moeda_Pixel_12: 8721189410380536840
+      Moeda_Pixel_13: -1498118401514618341
+      Moeda_Pixel_14: 9157163690300253619
+      Moeda_Pixel_2: 8163752348226087630
+      Moeda_Pixel_3: -5694989485324311828
+      Moeda_Pixel_4: 329546178674646210
+      Moeda_Pixel_5: -4764645748594468293
+      Moeda_Pixel_6: -7782734676603259071
+      Moeda_Pixel_7: -2490104059534591166
+      Moeda_Pixel_8: -485296248938932247
+      Moeda_Pixel_9: -3767229943974830768
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

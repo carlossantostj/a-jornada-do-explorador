@@ -1,0 +1,1913 @@
+fileFormatVersion: 2
+guid: a6ac733b8f6434f46956c69833318bf4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7720682563481122456
+    second: Espinhos Rochosos com Musgo_0
+  - first:
+      213: -5993802997437592600
+    second: Espinhos Rochosos com Musgo_1
+  - first:
+      213: -3153786838694855110
+    second: Espinhos Rochosos com Musgo_2
+  - first:
+      213: -1988331983847949641
+    second: Espinhos Rochosos com Musgo_3
+  - first:
+      213: -754638560311664785
+    second: Espinhos Rochosos com Musgo_4
+  - first:
+      213: -3605092950766521251
+    second: Espinhos Rochosos com Musgo_5
+  - first:
+      213: 7188199090739225282
+    second: Espinhos Rochosos com Musgo_6
+  - first:
+      213: -1379550666911190384
+    second: Espinhos Rochosos com Musgo_7
+  - first:
+      213: -7742849407840910075
+    second: Espinhos Rochosos com Musgo_8
+  - first:
+      213: -76567544207312326
+    second: Espinhos Rochosos com Musgo_9
+  - first:
+      213: 4717324137638432230
+    second: Espinhos Rochosos com Musgo_10
+  - first:
+      213: -5579051168146985750
+    second: Espinhos Rochosos com Musgo_11
+  - first:
+      213: -6222071045748436834
+    second: Espinhos Rochosos com Musgo_12
+  - first:
+      213: 8351436787375966994
+    second: Espinhos Rochosos com Musgo_13
+  - first:
+      213: 4567792402662871471
+    second: Espinhos Rochosos com Musgo_14
+  - first:
+      213: 6103794480158102887
+    second: Espinhos Rochosos com Musgo_15
+  - first:
+      213: 3771456043177518550
+    second: Espinhos Rochosos com Musgo_16
+  - first:
+      213: 6473567446322537994
+    second: Espinhos Rochosos com Musgo_17
+  - first:
+      213: -5386816044012004188
+    second: Espinhos Rochosos com Musgo_18
+  - first:
+      213: 8278506418213850569
+    second: Espinhos Rochosos com Musgo_19
+  - first:
+      213: -2249667137718924144
+    second: Espinhos Rochosos com Musgo_20
+  - first:
+      213: 968394411904121267
+    second: Espinhos Rochosos com Musgo_21
+  - first:
+      213: 4045905016978961658
+    second: Espinhos Rochosos com Musgo_22
+  - first:
+      213: 3682511219837654045
+    second: Espinhos Rochosos com Musgo_23
+  - first:
+      213: -8452458024747132146
+    second: Espinhos Rochosos com Musgo_24
+  - first:
+      213: 955621610372460225
+    second: Espinhos Rochosos com Musgo_25
+  - first:
+      213: 7495324024260309535
+    second: Espinhos Rochosos com Musgo_26
+  - first:
+      213: 2440654513905161174
+    second: Espinhos Rochosos com Musgo_27
+  - first:
+      213: 1929739264219362026
+    second: Espinhos Rochosos com Musgo_28
+  - first:
+      213: 6429674024107110272
+    second: Espinhos Rochosos com Musgo_29
+  - first:
+      213: -7096332156439480420
+    second: Espinhos Rochosos com Musgo_30
+  - first:
+      213: -4149764886341140362
+    second: Espinhos Rochosos com Musgo_31
+  - first:
+      213: -476684279816391666
+    second: Espinhos Rochosos com Musgo_32
+  - first:
+      213: -7843032912075823563
+    second: Espinhos Rochosos com Musgo_33
+  - first:
+      213: -8531986174625138689
+    second: Espinhos Rochosos com Musgo_34
+  - first:
+      213: 1857254390393416357
+    second: Espinhos Rochosos com Musgo_35
+  - first:
+      213: -3438861024368689584
+    second: Espinhos Rochosos com Musgo_36
+  - first:
+      213: -2342733623322660101
+    second: Espinhos Rochosos com Musgo_37
+  - first:
+      213: -7169157529543633937
+    second: Espinhos Rochosos com Musgo_38
+  - first:
+      213: 2083152310569190796
+    second: Espinhos Rochosos com Musgo_39
+  - first:
+      213: -1189478773195772440
+    second: Espinhos Rochosos com Musgo_40
+  - first:
+      213: -2219296689931958843
+    second: Espinhos Rochosos com Musgo_41
+  - first:
+      213: -6063330449154784155
+    second: Espinhos Rochosos com Musgo_42
+  - first:
+      213: -2594633791852035121
+    second: Espinhos Rochosos com Musgo_43
+  - first:
+      213: 6537973721719216910
+    second: Espinhos Rochosos com Musgo_44
+  - first:
+      213: -2748474625399063633
+    second: Espinhos Rochosos com Musgo_45
+  - first:
+      213: 4022572308241225615
+    second: Espinhos Rochosos com Musgo_46
+  - first:
+      213: 3389969896605217933
+    second: Espinhos Rochosos com Musgo_47
+  - first:
+      213: -7222253838842531085
+    second: Espinhos Rochosos com Musgo_48
+  - first:
+      213: -8613869954072060738
+    second: Espinhos Rochosos com Musgo_49
+  - first:
+      213: 6988422443053620577
+    second: Espinhos Rochosos com Musgo_50
+  - first:
+      213: -5227634312096554807
+    second: Espinhos Rochosos com Musgo_51
+  - first:
+      213: -2200478779545432210
+    second: Espinhos Rochosos com Musgo_52
+  - first:
+      213: 1026111056763951594
+    second: Espinhos Rochosos com Musgo_53
+  - first:
+      213: -7793072185603382779
+    second: Espinhos Rochosos com Musgo_54
+  - first:
+      213: 7441020176458693183
+    second: Espinhos Rochosos com Musgo_55
+  - first:
+      213: 4263932018607019117
+    second: Espinhos Rochosos com Musgo_56
+  - first:
+      213: -8567706832506611154
+    second: Espinhos Rochosos com Musgo_57
+  - first:
+      213: 6732263451357651486
+    second: Espinhos Rochosos com Musgo_58
+  - first:
+      213: 3818625775132827397
+    second: Espinhos Rochosos com Musgo_59
+  - first:
+      213: 3384757872953045795
+    second: Espinhos Rochosos com Musgo_60
+  - first:
+      213: 8882331734999748698
+    second: Espinhos Rochosos com Musgo_61
+  - first:
+      213: 8097313220440466088
+    second: Espinhos Rochosos com Musgo_62
+  - first:
+      213: -7352516692839527163
+    second: Espinhos Rochosos com Musgo_63
+  - first:
+      213: 2039499673310646179
+    second: Espinhos Rochosos com Musgo_64
+  - first:
+      213: -6153337045668334538
+    second: Espinhos Rochosos com Musgo_65
+  - first:
+      213: -8241680168722657574
+    second: Espinhos Rochosos com Musgo_66
+  - first:
+      213: 4925673991422002233
+    second: Espinhos Rochosos com Musgo_67
+  - first:
+      213: -120578226301859413
+    second: Espinhos Rochosos com Musgo_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_0
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 856
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869c72c4d10aad490800000000000000
+      internalID: -7720682563481122456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_1
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 860
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eb8f0c2eebb1dca0800000000000000
+      internalID: -5993802997437592600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_2
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 862
+        width: 51
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e7a46649f7b34d0800000000000000
+      internalID: -3153786838694855110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_3
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 854
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7baf13768960864e0800000000000000
+      internalID: -1988331983847949641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1753
+        height: 859
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6f9fc64a3cf685f0800000000000000
+      internalID: -754638560311664785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_5
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 792
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54fb47df0328fdc0800000000000000
+      internalID: -3605092950766521251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_6
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 781
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c22c420dfc91c360800000000000000
+      internalID: 7188199090739225282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_7
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 773
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092fa154af9dadce0800000000000000
+      internalID: -1379550666911190384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_8
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 773
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5058c48ac7fdb8490800000000000000
+      internalID: -7742849407840910075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_9
+      rect:
+        serializedVersion: 2
+        x: 1717
+        y: 684
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3af236693affeef0800000000000000
+      internalID: -76567544207312326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_10
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 652
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ed805a4f4d477140800000000000000
+      internalID: 4717324137638432230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 491
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeceeda858a3392b0800000000000000
+      internalID: -5579051168146985750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_12
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 386
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90dbee8953c6a9a0800000000000000
+      internalID: -6222071045748436834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_13
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 386
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b8ca3a28346e370800000000000000
+      internalID: 8351436787375966994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_14
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 336
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1d2703dfe046f30800000000000000
+      internalID: 4567792402662871471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_15
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 340
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76550db8db805b450800000000000000
+      internalID: 6103794480158102887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_16
+      rect:
+        serializedVersion: 2
+        x: 1578
+        y: 320
+        width: 50
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5a89b0a47e65430800000000000000
+      internalID: 3771456043177518550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_17
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 353
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0666934b4bb6d950800000000000000
+      internalID: 6473567446322537994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_18
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 241
+        width: 40
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac1a4a395f2e35b0800000000000000
+      internalID: -5386816044012004188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_19
+      rect:
+        serializedVersion: 2
+        x: 1659
+        y: 288
+        width: 31
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd8d68d9b923e270800000000000000
+      internalID: 8278506418213850569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_20
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 277
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09cc46158a397c0e0800000000000000
+      internalID: -2249667137718924144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_21
+      rect:
+        serializedVersion: 2
+        x: 1611
+        y: 253
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b9b40c369d607d00800000000000000
+      internalID: 968394411904121267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_22
+      rect:
+        serializedVersion: 2
+        x: 1679
+        y: 267
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af470044d21f52830800000000000000
+      internalID: 4045905016978961658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_23
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 269
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1450d39178ea1330800000000000000
+      internalID: 3682511219837654045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_24
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 259
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b1c04a536d2ba80800000000000000
+      internalID: -8452458024747132146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_25
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 232
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ceefe1aacc034d00800000000000000
+      internalID: 955621610372460225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_26
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 223
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12bc76fc7db40860800000000000000
+      internalID: 7495324024260309535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_27
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 225
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d355c86952fed120800000000000000
+      internalID: 2440654513905161174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_28
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 223
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae23be8f2afc7ca10800000000000000
+      internalID: 1929739264219362026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_29
+      rect:
+        serializedVersion: 2
+        x: 1703
+        y: 229
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fe574857aca3950800000000000000
+      internalID: 6429674024107110272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_30
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 176
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c973e3f6083c48d90800000000000000
+      internalID: -7096332156439480420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_31
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 217
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6704f3082d21966c0800000000000000
+      internalID: -4149764886341140362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_32
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 194
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04f78f4c2a7269f0800000000000000
+      internalID: -476684279816391666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_33
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 108
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536e502ee13f72390800000000000000
+      internalID: -7843032912075823563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_34
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 117
+        width: 6
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7bce057cb489980800000000000000
+      internalID: -8531986174625138689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_35
+      rect:
+        serializedVersion: 2
+        x: 1701
+        y: 122
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aa2fe4270b46c910800000000000000
+      internalID: 1857254390393416357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_36
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 98
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e71924e16b640d0800000000000000
+      internalID: -3438861024368689584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_37
+      rect:
+        serializedVersion: 2
+        x: 1669
+        y: 84
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf23d729e20fc7fd0800000000000000
+      internalID: -2342733623322660101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_38
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 29
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe31cb0f539028c90800000000000000
+      internalID: -7169157529543633937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_39
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 49
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85c28c4df7d8ec10800000000000000
+      internalID: 2083152310569190796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_40
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 0
+        width: 362
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed6ccf9b5f1e7fe0800000000000000
+      internalID: -1189478773195772440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_41
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 53
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c5c7693b697331e0800000000000000
+      internalID: -2219296689931958843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_42
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 0
+        width: 141
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564c156d419badba0800000000000000
+      internalID: -6063330449154784155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_43
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 41
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc34f6230520efbd0800000000000000
+      internalID: -2594633791852035121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_44
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 35
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b99e1d57c8bba50800000000000000
+      internalID: 6537973721719216910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_45
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 7
+        width: 54
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabf9e6e3e47bd9d0800000000000000
+      internalID: -2748474625399063633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_46
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 0
+        width: 85
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f879a0ca33c03d730800000000000000
+      internalID: 4022572308241225615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_47
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 9
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84fb6ef8a79b0f20800000000000000
+      internalID: 3389969896605217933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_48
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 50
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2f612166665cb90800000000000000
+      internalID: -7222253838842531085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_49
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 53
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebcdf1e3ae2657880800000000000000
+      internalID: -8613869954072060738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_50
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 38
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16d149a8f2ddbf060800000000000000
+      internalID: 6988422443053620577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_51
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 33
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c067d35a46b377b0800000000000000
+      internalID: -5227634312096554807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_52
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 39
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fc86965345671e0800000000000000
+      internalID: -2200478779545432210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_53
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 31
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9148ec19a7d3e00800000000000000
+      internalID: 1026111056763951594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_54
+      rect:
+        serializedVersion: 2
+        x: 1572
+        y: 30
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 502222cf22279d390800000000000000
+      internalID: -7793072185603382779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_55
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 12
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3ab5502d60d34760800000000000000
+      internalID: 7441020176458693183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_56
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 20
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d645c7364978c2b30800000000000000
+      internalID: 4263932018607019117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_57
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 14
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a91cc8704691980800000000000000
+      internalID: -8567706832506611154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_58
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 15
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e12a480a0fdcd6d50800000000000000
+      internalID: 6732263451357651486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_59
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 11
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f51f819eb7ef430800000000000000
+      internalID: 3818625775132827397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_60
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 17
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323b21c2a5319fe20800000000000000
+      internalID: 3384757872953045795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_61
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 21
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a50d6d107a1644b70800000000000000
+      internalID: 8882331734999748698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_62
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 16
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2ad6bf87f6f5070800000000000000
+      internalID: 8097313220440466088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_63
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 18
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d8b2ee50d96f990800000000000000
+      internalID: -7352516692839527163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_64
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 17
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afc43ba522cd4c10800000000000000
+      internalID: 2039499673310646179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_65
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 21
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634ffa90f84fa9aa0800000000000000
+      internalID: -6153337045668334538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_66
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 19
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade87e68d8baf9d80800000000000000
+      internalID: -8241680168722657574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_67
+      rect:
+        serializedVersion: 2
+        x: 1514
+        y: 15
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934c61ad5628b5440800000000000000
+      internalID: 4925673991422002233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Espinhos Rochosos com Musgo_68
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 16
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba981a5fdbe935ef0800000000000000
+      internalID: -120578226301859413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Espinhos Rochosos com Musgo_0: -7720682563481122456
+      Espinhos Rochosos com Musgo_1: -5993802997437592600
+      Espinhos Rochosos com Musgo_10: 4717324137638432230
+      Espinhos Rochosos com Musgo_11: -5579051168146985750
+      Espinhos Rochosos com Musgo_12: -6222071045748436834
+      Espinhos Rochosos com Musgo_13: 8351436787375966994
+      Espinhos Rochosos com Musgo_14: 4567792402662871471
+      Espinhos Rochosos com Musgo_15: 6103794480158102887
+      Espinhos Rochosos com Musgo_16: 3771456043177518550
+      Espinhos Rochosos com Musgo_17: 6473567446322537994
+      Espinhos Rochosos com Musgo_18: -5386816044012004188
+      Espinhos Rochosos com Musgo_19: 8278506418213850569
+      Espinhos Rochosos com Musgo_2: -3153786838694855110
+      Espinhos Rochosos com Musgo_20: -2249667137718924144
+      Espinhos Rochosos com Musgo_21: 968394411904121267
+      Espinhos Rochosos com Musgo_22: 4045905016978961658
+      Espinhos Rochosos com Musgo_23: 3682511219837654045
+      Espinhos Rochosos com Musgo_24: -8452458024747132146
+      Espinhos Rochosos com Musgo_25: 955621610372460225
+      Espinhos Rochosos com Musgo_26: 7495324024260309535
+      Espinhos Rochosos com Musgo_27: 2440654513905161174
+      Espinhos Rochosos com Musgo_28: 1929739264219362026
+      Espinhos Rochosos com Musgo_29: 6429674024107110272
+      Espinhos Rochosos com Musgo_3: -1988331983847949641
+      Espinhos Rochosos com Musgo_30: -7096332156439480420
+      Espinhos Rochosos com Musgo_31: -4149764886341140362
+      Espinhos Rochosos com Musgo_32: -476684279816391666
+      Espinhos Rochosos com Musgo_33: -7843032912075823563
+      Espinhos Rochosos com Musgo_34: -8531986174625138689
+      Espinhos Rochosos com Musgo_35: 1857254390393416357
+      Espinhos Rochosos com Musgo_36: -3438861024368689584
+      Espinhos Rochosos com Musgo_37: -2342733623322660101
+      Espinhos Rochosos com Musgo_38: -7169157529543633937
+      Espinhos Rochosos com Musgo_39: 2083152310569190796
+      Espinhos Rochosos com Musgo_4: -754638560311664785
+      Espinhos Rochosos com Musgo_40: -1189478773195772440
+      Espinhos Rochosos com Musgo_41: -2219296689931958843
+      Espinhos Rochosos com Musgo_42: -6063330449154784155
+      Espinhos Rochosos com Musgo_43: -2594633791852035121
+      Espinhos Rochosos com Musgo_44: 6537973721719216910
+      Espinhos Rochosos com Musgo_45: -2748474625399063633
+      Espinhos Rochosos com Musgo_46: 4022572308241225615
+      Espinhos Rochosos com Musgo_47: 3389969896605217933
+      Espinhos Rochosos com Musgo_48: -7222253838842531085
+      Espinhos Rochosos com Musgo_49: -8613869954072060738
+      Espinhos Rochosos com Musgo_5: -3605092950766521251
+      Espinhos Rochosos com Musgo_50: 6988422443053620577
+      Espinhos Rochosos com Musgo_51: -5227634312096554807
+      Espinhos Rochosos com Musgo_52: -2200478779545432210
+      Espinhos Rochosos com Musgo_53: 1026111056763951594
+      Espinhos Rochosos com Musgo_54: -7793072185603382779
+      Espinhos Rochosos com Musgo_55: 7441020176458693183
+      Espinhos Rochosos com Musgo_56: 4263932018607019117
+      Espinhos Rochosos com Musgo_57: -8567706832506611154
+      Espinhos Rochosos com Musgo_58: 6732263451357651486
+      Espinhos Rochosos com Musgo_59: 3818625775132827397
+      Espinhos Rochosos com Musgo_6: 7188199090739225282
+      Espinhos Rochosos com Musgo_60: 3384757872953045795
+      Espinhos Rochosos com Musgo_61: 8882331734999748698
+      Espinhos Rochosos com Musgo_62: 8097313220440466088
+      Espinhos Rochosos com Musgo_63: -7352516692839527163
+      Espinhos Rochosos com Musgo_64: 2039499673310646179
+      Espinhos Rochosos com Musgo_65: -6153337045668334538
+      Espinhos Rochosos com Musgo_66: -8241680168722657574
+      Espinhos Rochosos com Musgo_67: 4925673991422002233
+      Espinhos Rochosos com Musgo_68: -120578226301859413
+      Espinhos Rochosos com Musgo_7: -1379550666911190384
+      Espinhos Rochosos com Musgo_8: -7742849407840910075
+      Espinhos Rochosos com Musgo_9: -76567544207312326
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

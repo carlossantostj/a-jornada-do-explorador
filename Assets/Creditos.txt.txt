@@ -1,0 +1,17 @@
+CRÉDITOS — A JORNADA DO EXPLORADOR
+
+DESENVOLVIMENTO
+Jogo desenvolvido por Carlos Antônio Soares dos Santos.
+
+PERSONAGENS, INIMIGOS E CENÁRIOS
+Elementos visuais originais criados com auxílio de inteligência artificial para este projeto.
+
+MÚSICA
+Bitcade Free Music Pack Vol. 1
+Faixa: Bitcade-Music-02-Overworld
+Licença: Creative Commons Attribution 4.0 (CC BY 4.0).
+
+MOTOR DE DESENVOLVIMENTO
+Unity 6.
+
+Projeto acadêmico desenvolvido para a UniFECAF.

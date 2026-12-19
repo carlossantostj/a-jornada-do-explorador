@@ -1,0 +1,363 @@
+fileFormatVersion: 2
+guid: c4e72dec418bdbd469457e572833568a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2219514510654113351
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_0"
+  - first:
+      213: 1065042751456366261
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_1"
+  - first:
+      213: -954653776600890658
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_2"
+  - first:
+      213: 5185866348909427401
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_3"
+  - first:
+      213: 4619453430421839349
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_4"
+  - first:
+      213: -1414912424622174022
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_5"
+  - first:
+      213: 7822563679195732767
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_6"
+  - first:
+      213: 91842964976734392
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_7"
+  - first:
+      213: -7421094139252328241
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_8"
+  - first:
+      213: -8355790088529263020
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_9"
+  - first:
+      213: -7941633847048801734
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_10"
+  - first:
+      213: 4779280124203843755
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_11"
+  - first:
+      213: -8475737097065481996
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_12"
+  - first:
+      213: 1393139365129710209
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_13"
+  - first:
+      213: 1203844998429806829
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_14"
+  - first:
+      213: -9221201652518080339
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_15"
+  - first:
+      213: -4502679885373332006
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_16"
+  - first:
+      213: -8240063874942827108
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_17"
+  - first:
+      213: 2770722607527936245
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_18"
+  - first:
+      213: 8217088942170074725
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_19"
+  - first:
+      213: 2021899944145927106
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_20"
+  - first:
+      213: -3548353202515627872
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_21"
+  - first:
+      213: 8090171609337766694
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_22"
+  - first:
+      213: 6747894840191984862
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_23"
+  - first:
+      213: -4291136739203949463
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_24"
+  - first:
+      213: 307106115222813264
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_25"
+  - first:
+      213: 3869937535903226834
+    second: "Sprite de Explorador em Anima\xE7\xE3o Idle_26"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Sprite de Explorador em Anima\xE7\xE3o Idle_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7460d5d10bc4dce10800000000000000
+      internalID: 2219514510654113351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de Explorador em Anima\xE7\xE3o Idle_1"
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be49275dbac7ce00800000000000000
+      internalID: 1065042751456366261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de Explorador em Anima\xE7\xE3o Idle_2"
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed2083ab27360c2f0800000000000000
+      internalID: -954653776600890658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de Explorador em Anima\xE7\xE3o Idle_3"
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9caf56be7f5e7f740800000000000000
+      internalID: 5185866348909427401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de Explorador em Anima\xE7\xE3o Idle_4"
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fdd0c88b689b1040800000000000000
+      internalID: 4619453430421839349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de Explorador em Anima\xE7\xE3o Idle_5"
+      rect:
+        serializedVersion: 2
+        x: 1810
+        y: 0
+        width: 362
+        height: 724
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0db1675a83d5ce0800000000000000
+      internalID: -1414912424622174022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Sprite de Explorador em Anima\xE7\xE3o Idle_6"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2172
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 150cdb3bb665a7c47a21ce036a6278b8
+      internalID: -1046245341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ebf89ff225b5a2743b71fb78adabe2df
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":1.0},"gridSpriteSize":{"x":362.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      "Sprite de Explorador em Anima\xE7\xE3o Idle_0": 2219514510654113351
+      "Sprite de Explorador em Anima\xE7\xE3o Idle_1": 1065042751456366261
+      "Sprite de Explorador em Anima\xE7\xE3o Idle_2": -954653776600890658
+      "Sprite de Explorador em Anima\xE7\xE3o Idle_3": 5185866348909427401
+      "Sprite de Explorador em Anima\xE7\xE3o Idle_4": 4619453430421839349
+      "Sprite de Explorador em Anima\xE7\xE3o Idle_5": -1414912424622174022
+      "Sprite de Explorador em Anima\xE7\xE3o Idle_6": -1046245341
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
