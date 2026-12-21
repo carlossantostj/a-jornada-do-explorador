@@ -61,3 +61,7 @@ UniFECAF – Análise e Desenvolvimento de Sistemas
 Professor: Vitor Vieira
 
 RA: 140302
+
+## Vídeo de apresentação
+
+[Assistir ao vídeo pitch no YouTube](https://youtu.be/Z7FSY07xzrw)
